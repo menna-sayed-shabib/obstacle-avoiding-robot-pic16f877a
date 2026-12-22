@@ -1,6 +1,6 @@
 # Obstacle Avoiding Robot (PIC16F877A)
 Autonomous obstacle-avoiding robot built with a PIC16F877A microcontroller, L293D dual H-bridge motor driver, and dual IR sensors, programmed in mikroC PRO for PIC.
-Built and defended with distinction during my semester as a Computer Science student.
+Built and defended with distinction during my first-semester as a Computer Science student.
 
 # Hardware & Pinout Documentation
 Microcontroller (PIC16F877A) Essentials
