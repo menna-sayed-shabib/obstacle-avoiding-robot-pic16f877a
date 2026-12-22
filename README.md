@@ -33,3 +33,8 @@ Actuator Outputs
 
 # Files
 - `main.c` — mikroC control logic for IR sensor reading and motor steering.
+- ## Gallery
+| View 1 | View 2 |
+| :---: | :---: |
+| ![pic1](pic1.png) | ![pic2](pic2.png) |
+| ![pic3](pic3.png) | ![pic4](pic4.png) |
